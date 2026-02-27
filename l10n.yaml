@@ -1,0 +1,5 @@
+arb-dir: lib/core/idiomas
+template-arb-file: app_es.arb
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+untranslated-messages-file: l10n_errors.txt

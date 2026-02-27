@@ -1,0 +1,10 @@
+{
+  "@@locale": "en",
+  "appTitle": "Mesio",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "budgetTitle": "Budget",
+  "availableMoney": "Available Money",
+  "nextPayment": "Next payment"
+}
